@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ambalan Pramuka Penegak SMK SMTI Padang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-left">SMK SMTI Padang — Kementerian Perindustrian RI</div>
+  <div class="topbar-right">
+    <a href="https://instagram.com/dewanambalan_smti">Instagram</a>
+    <a href="#kontak">Kontak</a>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" onclick="goTo('hero')">
+      <img src="logo-pramuka.png" 
+           alt="Logo Ambalan Pramuka Penegak SMK SMTI Padang" 
+           class="logo-image"
+           loading="lazy">
+      <div class="logo-text">
+        <div class="logo-main">Ambalan SMK SMTI Padang</div>
+        <div class="logo-sub">Pramuka Penegak</div>
+      </div>
+    </a>
+    <div class="nav-menu">
+      <a onclick="goTo('hero')" class="active">Beranda</a>
+      <a onclick="goTo('tentang')">Tentang Ambalan</a>
+      <a onclick="goTo('visi-misi')">Visi & Misi</a>
+      <a onclick="goTo('pengurus')">Pengurus</a>
+      <a onclick="goTo('proker')">Program Kerja</a>
+      <a onclick="goTo('berita')">Berita</a>
+      <a onclick="goTo('galeri')">Galeri</a>
+      <a onclick="goTo('kontak')" class="nav-cta">Hubungi Kami</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE TABS -->
+<div class="page-tabs">
+  <div class="page-tabs-inner">
+    <div class="ptab active" onclick="goTo('hero')">Halaman Muka</div>
+    <div class="ptab" onclick="goTo('tentang')">Tentang Kami</div>
+    <div class="ptab" onclick="goTo('visi-misi')">Visi & Misi</div>
+    <div class="ptab" onclick="goTo('tugas')">Kegiatan Ambalan</div>
+    <div class="ptab" onclick="goTo('pengurus')">Struktur Pengurus</div>
+    <div class="ptab" onclick="goTo('proker')">Program Kerja</div>
+    <div class="ptab" onclick="goTo('berita')">Berita & Info</div>
+    <div class="ptab" onclick="goTo('galeri')">Galeri</div>
+    <div class="ptab" onclick="goTo('kontak')">Kontak</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">Gerakan Pramuka Penegak</div>
+      <h1>Ambalan Ir.Juanda & Rohana Kudus<br><span>SMK SMTI Padang</span></h1>
+      <p class="hero-sub">Membina karakter, kemandirian, dan jiwa kepemimpinan melalui kegiatan kepramukaan yang terstruktur, bermakna, dan penuh semangat.</p>
+      <div class="hero-btns">
+        <button class="btn-hero btn-primary" onclick="goTo('tentang')">Kenali Ambalan</button>
+        <button class="btn-hero btn-secondary" onclick="goTo('proker')">Program Kerja</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-num">2026</div>
+      <div class="hero-card-label">Periode Aktif</div>
+      <div class="hero-card-divider"></div>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:8px;">
+        <div style="text-align:center;">
+          <div style="font-size:1.6rem;font-weight:700;font-family:'Playfair Display',serif;color:#FFB300;">65+</div>
+          <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;color:#A8C890;text-transform:uppercase;margin-top:2px;">Anggota Aktif</div>
+        </div>
+        <div class="hero-card-divider"></div>
+        <div style="text-align:center;">
+          <div style="font-size:1.6rem;font-weight:700;font-family:'Playfair Display',serif;color:#FFB300;">12</div>
+          <div style="font-size:10px;font-weight:600;letter-spacing:0.1em;color:#A8C890;text-transform:uppercase;margin-top:2px;">Program Kerja</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section class="section" id="tentang">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-body">
+        <div class="section-label">Tentang Kami</div>
+        <h2 class="section-title">Mengenal Ambalan Ir.Juanda & Rohana Kudus</h2>
+        <p class="section-desc">Mengenal lebih dekat organisasi Ambalan Pramuka Penegak di SMK SMTI Padang.</p>
+        <p>Ambalan (Ambalan Pramuka Penegak) adalah organisasi kesiswaan tertinggi di SMK SMTI Padang yang menjadi penyalur aspirasi antara siswa dengan pihak sekolah.</p>
+        <p>Sebagai organisasi kepanduan, Ambalan menjalankan program pembinaan watak, keterampilan kepramukaan, dan pengabdian masyarakat berlandaskan Dasadarma Pramuka.</p>
+        <p>Ambalan SMK SMTI Padang berada di bawah pembinaan Pembina Pramuka sekolah dan berkomitmen mencetak anggota penegak yang disiplin, bertanggung jawab, dan siap mengabdi kepada bangsa.</p>
+      </div>
+      <div>
+        <div class="about-highlight">
+          <h3>PERAN UTAMA Ambalan</h3>
+          <ul>
+            <li>Membina anggota berlandaskan Dasadarma Pramuka</li>
+            <li>Menyelenggarakan latihan rutin kepramukaan</li>
+            <li>Mengikuti lomba dan jambore tingkat cabang hingga nasional</li>
+            <li>Melaksanakan kegiatan bakti sosial dan pengabdian masyarakat</li>
+            <li>Melatih keterampilan bertahan hidup dan navigasi alam</li>
+            <li>Melantik anggota dari Bantara ke tingkat Laksana</li>
+          </ul>
+        </div>
+        <div style="margin-top:1.25rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+          <div style="background:var(--gray-light);border-radius:10px;padding:1.25rem;text-align:center;">
+            <div style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--blue);">85+</div>
+            <div style="font-size:11px;font-weight:600;color:var(--text-muted);letter-spacing:0.08em;text-transform:uppercase;margin-top:4px;">Anggota Aktif</div>
+          </div>
+          <div style="background:var(--gray-light);border-radius:10px;padding:1.25rem;text-align:center;">
+            <div style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--accent);">23+</div>
+            <div style="font-size:11px;font-weight:600;color:var(--text-muted);letter-spacing:0.08em;text-transform:uppercase;margin-top:4px;">Tahun Berdiri</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISI MISI -->
+<div class="section-alt" id="visi-misi">
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">Arah & Tujuan</div>
+      <h2 class="section-title">Visi & Misi Ambalan</h2>
+      <p class="section-desc">Landasan gerak dan semangat pengurus Ambalan SMK SMTI Padang.</p>
+      <div class="vm-grid">
+        <div class="vm-card visi">
+          <div class="vm-card-icon">🏛️</div>
+          <h3>Visi</h3>
+          <p>Menjadi ambalan penegak terbaik yang melahirkan generasi berkarakter Pancasila, terampil, mandiri, dan siap mengabdi kepada bangsa melalui semangat kepramukaan Indonesia.</p>
+        </div>
+        <div class="vm-card misi">
+          <div class="vm-card-icon">⚡</div>
+          <h3>Misi</h3>
+          <ul>
+            <li>Membina anggota berlandaskan nilai-nilai Dasadarma Pramuka</li>
+            <li>Menyelenggarakan latihan rutin dan kegiatan kepanduan yang bermakna</li>
+            <li>Mengikuti lomba kepramukaan dan jambore di berbagai tingkatan</li>
+            <li>Melaksanakan program bakti sosial dan pengabdian kepada masyarakat</li>
+            <li>Menumbuhkan semangat patriotisme, disiplin, dan kemandirian anggota</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- TUGAS Ambalan -->
+<section class="section" id="tugas">
+  <div class="section-inner">
+    <div class="section-label">Fungsi & Kewenangan</div>
+    <h2 class="section-title">Tugas & Wewenang Ambalan</h2>
+    <p class="section-desc">Peran dan tanggung jawab yang diemban oleh Ambalan Pramuka Penegak.</p>
+    <div class="tugas-grid">
+      <div class="tugas-card">
+        <div class="tugas-num">01</div>
+        <h3>Latihan Rutin Kepramukaan</h3>
+        <p>Latihan mingguan mencakup keterampilan tali temali, morse, semaphore, PBB, dan navigasi alam.</p>
+      </div>
+      <div class="tugas-card">
+        <div class="tugas-num">02</div>
+        <h3>Perkemahan & Jelajah Alam</h3>
+        <p>Kegiatan berkemah dan jelajah alam untuk melatih ketahanan fisik, kerja sama, dan kemandirian.</p>
+      </div>
+      <div class="tugas-card">
+        <div class="tugas-num">03</div>
+        <h3>Bakti Sosial Masyarakat</h3>
+        <p>Program pengabdian kepada masyarakat meliputi kerja bakti, donor darah, dan pemberian bantuan.</p>
+      </div>
+      <div class="tugas-card">
+        <div class="tugas-num">04</div>
+        <h3>Lomba & Raimuna</h3>
+        <p>Partisipasi aktif dalam raimuna kepramukaan tingkat cabang, daerah, hingga nasional serta jambore.</p>
+      </div>
+      <div class="tugas-card">
+        <div class="tugas-num">05</div>
+        <h3>Pelatihan P3K & SAR Dasar</h3>
+        <p>Pembekalan pertolongan pertama, teknik SAR dasar, dan penanganan kedaruratan bersama lembaga terkait.</p>
+      </div>
+      <div class="tugas-card">
+        <div class="tugas-num">06</div>
+        <h3>Pelantikan Bantara & Laksana</h3>
+        <p>Proses pencapaian SKK dan pelantikan resmi anggota dari tingkat Bantara ke Penegak Laksana.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PENGURUS -->
+<div class="section-alt" id="pengurus">
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">Dewan Ambalan</div>
+      <h2 class="section-title">Struktur Dewan Ambalan 2026/2027</h2>
+      <p class="section-desc">Susunan Dewan Ambalan Penegak SMK SMTI Padang periode 2024/2025.</p>
+
+      <!-- PENGURUS PEMANGU ADAT (Featured) -->
+      <div class="pengurus-featured">
+        <div class="pcard featured">
+          <div class="pcard-avatar featured">FA</div>
+          <div class="pcard-name">Fathabiyu Anafi Alra</div>
+          <div class="pcard-role">Pemangku Adat</div>
+        </div>
+        <div class="pcard featured">
+          <div class="pcard-avatar featured">VA</div>
+          <div class="pcard-name">Vanesya Aprilna Chandra</div>
+          <div class="pcard-role">Pemangku Adat</div>
+        </div>
+      </div>
+
+      <!-- PENGURUS LAINNYA -->
+      <div class="pengurus-row">
+        <!-- Pradana -->
+        <div class="pcard">
+          <div class="pcard-avatar a">AP</div>
+          <div class="pcard-name">Muhammad Andis Purbaya</div>
+          <div class="pcard-role">Pradana Putra</div>
+        </div>
+        <div class="pcard">
+          <div class="pcard-avatar a">PN</div>
+          <div class="pcard-name">Batrisia Najla</div>
+          <div class="pcard-role">Pradana Putri</div>
+        </div>
+
+        <!-- Sekretaris -->
+        <div class="pcard">
+          <div class="pcard-avatar b">RA</div>
+          <div class="pcard-name">Raffa Abigail Yafsi</div>
+          <div class="pcard-role">Sekretaris Putra</div>
+        </div>
+        <div class="pcard">
+          <div class="pcard-avatar b">NM</div>
+          <div class="pcard-name">Nikita Maulidia</div>
+          <div class="pcard-role">Sekretaris Putri</div>
+        </div>
+        <!-- Bendahara -->
+        <div class="pcard">
+          <div class="pcard-avatar c">FR</div>
+          <div class="pcard-name">Farelo Ramadhani</div>
+          <div class="pcard-role">Bendahara Putra</div>
+        </div>
+        <div class="pcard">
+          <div class="pcard-avatar c">NF</div>
+          <div class="pcard-name">Neng Fauziah Putri</div>
+          <div class="pcard-role">Bendahara Putri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PROGRAM KERJA -->
+<section class="section" id="proker">
+  <div class="section-inner">
+    <div class="section-label">Program Unggulan</div>
+    <h2 class="section-title">Program Kerja Ambalan</h2>
+    <p class="section-desc">Kegiatan terprogram Ambalan Penegak SMK SMTI Padang periode 2024/2025.</p>
+    <div class="proker-grid">
+      <div class="proker-item">
+        <div class="proker-icon">🗳️</div>
+        <div class="proker-body">
+          <h3>Perkemahan Tahunan</h3>
+          <p>Perkemahan bersama seluruh anggota untuk melatih kemandirian, kerjasama, dan ketahanan di alam terbuka.</p>
+          <span class="proker-tag tag-tahunan">Tahunan</span>
+        </div>
+      </div>
+      <div class="proker-item">
+        <div class="proker-icon">📋</div>
+        <div class="proker-body">
+          <h3>Latihan Rutin Mingguan</h3>
+          <p>Latihan kepramukaan setiap Sabtu mencakup keterampilan teknik, PBB, sandi, dan pengembangan diri.</p>
+          <span class="proker-tag tag-rutin">Rutin</span>
+        </div>
+      </div>
+      <div class="proker-item">
+        <div class="proker-icon">📣</div>
+        <div class="proker-body">
+          <h3>Jelajah Alam & Navigasi</h3>
+          <p>Latihan orienteering, membaca peta topografi, dan navigasi alam bebas untuk mengasah insting kepanduan.</p>
+          <span class="proker-tag tag-rutin">Rutin</span>
+        </div>
+      </div>
+      <div class="proker-item">
+        <div class="proker-icon">🎓</div>
+        <div class="proker-body">
+          <h3>Pelantikan Bantara & Laksana</h3>
+          <p>Pelantikan resmi anggota baru sebagai Penegak Bantara dan kenaikan tingkat ke Laksana.</p>
+          <span class="proker-tag tag-tahunan">Tahunan</span>
+        </div>
+      </div>
+      <div class="proker-item">
+        <div class="proker-icon">🤝</div>
+        <div class="proker-body">
+          <h3>Lomba Tingkat & Jambore</h3>
+          <p>Mengikuti lomba kepramukaan tingkat cabang, daerah, dan jambore nasional / regional.</p>
+          <span class="proker-tag tag-tahunan">Tahunan</span>
+        </div>
+      </div>
+      <div class="proker-item">
+        <div class="proker-icon">🌱</div>
+        <div class="proker-body">
+          <h3>Bakti Sosial & Lingkungan</h3>
+          <p>Kegiatan kerja bakti, donor darah, dan bantuan kepada warga yang membutuhkan di sekitar sekolah.</p>
+          <span class="proker-tag tag-insidental">Insidental</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BERITA -->
+<div class="section-alt" id="berita">
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">Informasi Terkini</div>
+      <h2 class="section-title">Berita & Pengumuman</h2>
+      <p class="section-desc">Ikuti perkembangan terbaru dari Ambalan Penegak SMK SMTI Padang.</p>
+      <div class="berita-grid">
+        <div class="berita-main">
+          <div class="berita-img">🏆</div>
+          <div class="berita-body">
+            <div class="berita-meta">
+              <span class="berita-tag">Utama</span>
+              <span class="berita-date">15 Februari 2024</span>
+            </div>
+            <h3>Pelantikan Dewan Ambalan SMK SMTI Padang Periode 2024/2025</h3>
+            <p>Kamis, 15 Februari 2024 — Pelantikan Dewan Ambalan yang baru resmi dilaksanakan oleh Kepala SMK SMTI Padang, Sylvi, S.T, M.Si. Pradana terpilih, Fathurrahman Al Faraby, siap mengemban amanah memimpin Ambalan periode ini.</p>
+          </div>
+        </div>
+        <div class="berita-list-side">
+          <div class="berita-item">
+            <div class="berita-item-date"><div class="bid-num">10</div><div class="bid-mon">Apr</div></div>
+            <div class="berita-item-text">
+              <h4>Jelajah Alam & Navigasi Semester Genap 2024</h4>
+              <p>Seluruh anggota mengikuti perkemahan 3 hari 2 malam...</p>
+            </div>
+          </div>
+          <div class="berita-item">
+            <div class="berita-item-date"><div class="bid-num">25</div><div class="bid-mon">Mar</div></div>
+            <div class="berita-item-text">
+              <h4>Juara II Lomba Tingkat IV Kwarcab</h4>
+              <p>Tim Ambalan raih juara pada lomba pionering dan PPGD...</p>
+            </div>
+          </div>
+          <div class="berita-item">
+            <div class="berita-item-date"><div class="bid-num">01</div><div class="bid-mon">Mar</div></div>
+            <div class="berita-item-text">
+              <h4>Pengumuman Jadwal Perkemahan Tahunan 2024</h4>
+              <p>23 anggota baru resmi dilantik sebagai Penegak Bantara...</p>
+            </div>
+          </div>
+          <div class="berita-item">
+            <div class="berita-item-date"><div class="bid-num">18</div><div class="bid-mon">Feb</div></div>
+            <div class="berita-item-text">
+              <h4>Bakti Sosial Ambalan di Kelurahan Padang Barat</h4>
+              <p>Kegiatan kerja bakti dan santunan anak yatim bersama warga...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- GALERI -->
+<section class="section" id="galeri">
+  <div class="section-inner">
+    <div class="section-label">Dokumentasi</div>
+    <h2 class="section-title">Galeri Kegiatan</h2>
+    <p class="section-desc">Momen-momen berkesan dari berbagai kegiatan Ambalan Penegak SMK SMTI Padang.</p>
+    
+    <div class="galeri-grid">
+      <div class="galeri-item" data-title="Pelantikan Bantara 2024">
+        <img src="pelantikan-bantara.png" alt="Pelantikan Bantara 2024" class="galeri-thumb" loading="lazy">
+        <div class="galeri-overlay">
+          <span class="galeri-label">Pelantikan Bantara 2024</span>
+        </div>
+      </div>
+      
+      <div class="galeri-item" data-title="Perkemahan Tahunan">
+        <img src="perkemahan-tahunan.png" alt="Perkemahan Tahunan" class="galeri-thumb" loading="lazy">
+        <div class="galeri-overlay">
+          <span class="galeri-label">Perkemahan Tahunan</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<div class="section-alt" id="kontak">
+  <section class="section">
+    <div class="section-inner">
+      <div class="section-label">Hubungi Kami</div>
+      <h2 class="section-title">Kontak & Lokasi</h2>
+      <p class="section-desc">Hubungi kami untuk informasi kegiatan atau bergabung menjadi anggota.</p>
+      <div class="kontak-grid">
+        <div class="kontak-info-card">
+          <h3>Sekretariat Ambalan</h3>
+          <div class="kontak-rows">
+            <div class="kontak-row">
+              <div class="kontak-icon">📍</div>
+              <div class="kontak-row-text">
+                <strong>Alamat</strong>
+                <span>Jl. Ir. H. Juanda No.2, Padang Barat, Kota Padang, Sumatera Barat 25129</span>
+              </div>
+            </div>
+            <div class="kontak-row">
+              <div class="kontak-icon">🏫</div>
+              <div class="kontak-row-text">
+                <strong>Sekolah</strong>
+                <span>SMK SMTI Padang — Kementerian Perindustrian RI</span>
+              </div>
+            </div>
+            <div class="kontak-row">
+              <div class="kontak-icon">📱</div>
+              <div class="kontak-row-text">
+                <strong>Instagram</strong>
+                <span>@dewanambalan_smti</span>
+              </div>
+            </div>
+            <div class="kontak-row">
+              <div class="kontak-icon">✉️</div>
+              <div class="kontak-row-text">
+                <strong>Email</strong>
+                <span>ambalan.smtipadang@gmail.com</span>
+              </div>
+            </div>
+            <div class="kontak-row">
+              <div class="kontak-icon">🕐</div>
+              <div class="kontak-row-text">
+                <strong>Jam Aktif</strong>
+                <span>Senin – Jumat, 07.30 – 15.30 WIB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="kontak-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" placeholder="Nama Anda" />
+            </div>
+            <div class="form-group">
+              <label>Tingkatan</label>
+              <input type="text" placeholder="Bantara / Laksana" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Jenis Pesan</label>
+            <select>
+              <option>Informasi Keanggotaan</option>
+              <option>Pertanyaan Umum</option>
+              <option>Pengaduan</option>
+              <option>Informasi Kegiatan</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Pesan</label>
+            <textarea placeholder="Tulis pertanyaan atau pesan Anda di sini..."></textarea>
+          </div>
+          <button class="btn-submit" onclick="alert('Pesan berhasil dikirim! Kami akan segera merespons.')">Kirim Pesan →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <!-- Ganti SVG dengan foto logo -->
+        <img src="logo-pramuka.png" 
+             alt="Logo Ambalan Pramuka Penegak SMK SMTI Padang" 
+             style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--accent-light);"
+             loading="lazy">
+        <div>
+          <div style="font-size:15px;font-weight:700;color:white;">Ambalan SMK SMTI Padang</div>
+          <div style="font-size:11px;color:#7A6850;letter-spacing:0.06em;">Ambalan Pramuka Penegak</div>
+        </div>
+      </div>
+      <p>Gugus depan Pramuka Penegak yang berpangkalan di SMK SMTI Padang, membina anggota berkarakter, mandiri, dan berdedikasi.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigasi</h4>
+      <ul>
+        <li onclick="goTo('hero')">Beranda</li>
+        <li onclick="goTo('tentang')">Tentang Ambalan</li>
+        <li onclick="goTo('visi-misi')">Visi & Misi</li>
+        <li onclick="goTo('tugas')">Kegiatan Ambalan</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Organisasi</h4>
+      <ul>
+        <li onclick="goTo('pengurus')">Struktur Pengurus</li>
+        <li onclick="goTo('proker')">Program Kerja</li>
+        <li onclick="goTo('berita')">Berita & Info</li>
+        <li onclick="goTo('galeri')">Galeri</li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Kontak</h4>
+      <ul>
+        <li>Jl. Ir. H. Juanda No.2</li>
+        <li>Padang, Sumatera Barat</li>
+        <li>ambalan.smtipadang@gmail.com</li>
+        <li onclick="goTo('kontak')">Kirim Pesan</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>©2026 <span>Ambalan SMK SMTI Padang</span>. Semua hak dilindungi.</p>
+    <p>Dibuat dengan ❤ oleh Dewan Ambalan SMK SMTI Padang</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
